@@ -1,0 +1,13 @@
+import { logger } from '../utils/logger.js';
+
+export const errorHandler = (err, req, res, next) => {
+  logger.error('Unhandled error', err);
+
+  const status = err.status || 500;
+  const message = status === 500 ? 'Error interno del servidor' : err.message;
+
+  res.status(status).json({
+    message,
+  });
+};
+

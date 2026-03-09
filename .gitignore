@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+yarn-error.log
+dist
+coverage
+logs
+
+.env
+.env.*
+
+.DS_Store
+Thumbs.db
+
+docker-data
